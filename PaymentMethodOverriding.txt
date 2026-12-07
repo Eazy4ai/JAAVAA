@@ -1,0 +1,20 @@
+class Payment { void type() { System.out.println("Payment"); } }
+class CashPayment extends Payment {
+ void type() { System.out.println("Cash Payment"); }
+}
+class OnlinePayment extends Payment {
+ void type() { System.out.println("Online Payment"); }
+}
+class Test {
+ public static void main(String[] args) {
+ new CashPayment().type();
+ new OnlinePayment().type();
+ }
+}
+
+
+
+javac Test.java
+java Test
+Cash Payment
+Online Payment
