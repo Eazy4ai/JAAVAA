@@ -1,0 +1,16 @@
+import java.util.Scanner;
+class Read {
+ public static void main(String[] args) {
+ Scanner sc = new Scanner(System.in);
+ String n = sc.nextLine();
+ int r = sc.nextInt(), m = sc.nextInt();
+ System.out.println(n + " " + r + " " + m);
+ }
+}
+
+
+javac Read.java
+java Read
+Vaishnavi
+501
+85
