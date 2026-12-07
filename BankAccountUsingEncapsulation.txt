@@ -1,0 +1,10 @@
+class BankAccount {
+ private double balance;
+ double getBalance() { return balance; }
+ void setBalance(double b) { balance = b; }
+ public static void main(String[] args) {
+ BankAccount a = new BankAccount();
+ a.setBalance(5000);
+ System.out.println("Balance: " + a.getBalance());
+ }
+}
