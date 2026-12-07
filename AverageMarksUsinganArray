@@ -1,0 +1,14 @@
+class Marks {
+ public static void main(String[] args) {
+ int[] m = {80, 75, 90, 65, 85};
+ int t = 0;
+ for (int x : m) t += x;
+ System.out.println("Total: " + t + ", Average: " + t / 5.0);
+ }
+}
+
+
+
+javac Marks.java
+java Marks
+Total: 395, Average: 79.0
