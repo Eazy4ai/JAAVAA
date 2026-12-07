@@ -1,0 +1,14 @@
+abstract class Shape { abstract double area(); }
+class Circle extends Shape {
+ double r = 5;
+ double area() { return Math.PI * r * r; }
+ public static void main(String[] args) {
+ System.out.println("Area: " + new Circle().area());
+ }
+}
+
+
+
+javac Circle.java
+java Circle
+Area: 78.53981633974483
