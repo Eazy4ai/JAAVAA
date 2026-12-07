@@ -1,0 +1,16 @@
+class Vehicle {
+ String brand = "Toyota";
+ void show() { System.out.println("Brand: " + brand); }
+}
+class Car extends Vehicle {
+ public static void main(String[] args) {
+ Car c = new Car();
+ c.show();
+ }
+}
+
+
+
+javac Car.java
+java Car
+Brand: Toyota
