@@ -1,0 +1,16 @@
+interface Camera { void click(); }
+interface MusicPlayer { void play(); }
+class Smartphone implements Camera, MusicPlayer {
+ public void click() { System.out.println("Photo clicked"); }
+ public void play() { System.out.println("Music playing"); }
+ public static void main(String[] args) {
+ Smartphone s = new Smartphone();
+ s.click(); s.play();
+ }
+}
+
+
+javac Smartphone.java
+java Smartphone
+Photo clicked
+Music playing
