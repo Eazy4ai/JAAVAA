@@ -1,0 +1,23 @@
+import javax.swing.*;
+class Login {
+ public static void main(String[] args) {
+ JFrame f = new JFrame("Login");
+ JTextField u = new JTextField(10);
+ JPasswordField p = new JPasswordField(10);
+ JButton b = new JButton("Login");
+ JLabel m = new JLabel();
+ b.addActionListener(e -> m.setText(
+ u.getText().equals("admin") && new String(p.getPassword()).equals("1234")
+ ? "Login Successful" : "Invalid Credentials"));
+ f.setLayout(new java.awt.FlowLayout());
+ f.add(u); f.add(p); f.add(b); f.add(m);
+ f.setSize(250, 150); f.setVisible(true);
+ f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+ }
+}
+
+
+
+
+javac Login.java
+java Login
