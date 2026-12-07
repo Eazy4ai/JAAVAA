@@ -1,0 +1,26 @@
+class AgeException extends Exception {
+    AgeException(String m) {
+        super(m);
+    }
+}
+class Age {
+    public static void main(String[] args) {
+        try {
+            int age = 15;
+
+            if (age < 18) {
+                throw new AgeException("Age below 18");
+            }
+            System.out.println("Valid age");
+        } catch (AgeException e) {
+            System.out.println(e.getMessage());
+        }
+    }
+}
+
+
+
+
+javac Age.java
+java Age
+Age below 18
