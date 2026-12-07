@@ -1,0 +1,16 @@
+import java.io.FileWriter;
+class Write {
+ public static void main(String[] args) throws Exception {
+ FileWriter f = new FileWriter("out.txt");
+ f.write("Hello Java");
+ f.close();
+ System.out.println("File written");
+ }
+}
+
+
+
+
+javac Write.java
+java Write
+File written
