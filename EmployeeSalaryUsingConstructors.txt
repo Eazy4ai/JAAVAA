@@ -1,0 +1,8 @@
+class Employee {
+ String name; double salary;
+ Employee(String n, double s) { name = n; salary = s; }
+ public static void main(String[] args) {
+ Employee e = new Employee("Ravi", 30000);
+ System.out.println(e.name + " earns " + e.salary);
+ }
+}
