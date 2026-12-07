@@ -1,0 +1,16 @@
+import java.util.Vector;
+class Names {
+ public static void main(String[] args) {
+ Vector<String> v = new Vector<>();
+ v.add("Amit"); v.add("Riya"); v.add("Sam");
+ v.add("Neha");
+ v.remove("Riya");
+ System.out.println(v);
+ }
+}
+
+
+
+javac Names.java
+java Names
+[Amit, Sam, Neha]
