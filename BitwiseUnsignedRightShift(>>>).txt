@@ -1,0 +1,16 @@
+import java.util.Scanner;
+class Shift {
+ public static void main(String[] args) {
+ Scanner sc = new Scanner(System.in);
+ int n = sc.nextInt(), s = sc.nextInt();
+ System.out.println(n + " >>> " + s + " = " + (n >>> s));
+ }
+}
+
+
+
+
+javac Shift.java
+java Shift
+16
+2
