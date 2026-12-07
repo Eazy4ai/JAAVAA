@@ -1,0 +1,26 @@
+import javax.swing.JFrame;
+import javax.swing.JPanel;
+import java.awt.Color;
+import java.awt.Graphics;
+
+public class Shapes extends JPanel {
+    @Override
+    protected void paintComponent(Graphics g) {
+        super.paintComponent(g);
+        // Red Circle/Oval
+        g.setColor(Color.RED); 
+        g.fillOval(30, 30, 80, 80);
+
+        // Blue Rectangle
+        g.setColor(Color.BLUE); 
+        g.fillRect(150, 30, 100, 80);
+    }
+
+    public static void main(String[] args) {
+        JFrame frame = new JFrame("Shapes");
+        frame.add(new Shapes());
+        frame.setSize(300, 200);
+        frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        frame.setVisible(true);
+    }
+}
