@@ -1,0 +1,20 @@
+import javax.swing.*;
+class Calc {
+ public static void main(String[] args) {
+ JFrame f = new JFrame("Add");
+ JTextField a = new JTextField(5), b = new JTextField(5);
+ JButton btn = new JButton("Add");
+ JLabel r = new JLabel("Sum: ");
+ btn.addActionListener(e -> r.setText("Sum: " +
+ (Double.parseDouble(a.getText()) + Double.parseDouble(b.getText()))));
+ f.setLayout(new java.awt.FlowLayout());
+ f.add(a); f.add(b); f.add(btn); f.add(r);
+ f.setSize(300, 120); f.setVisible(true);
+ f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+ }
+}
+
+
+
+javac Calc.java
+java Calc
