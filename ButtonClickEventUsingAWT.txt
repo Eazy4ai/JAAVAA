@@ -1,0 +1,17 @@
+import java.awt.*;
+class Btn {
+ public static void main(String[] args) {
+ Frame f = new Frame("AWT");
+ Button b = new Button("Click");
+ Label l = new Label(" ");
+ b.addActionListener(e -> l.setText("Button Clicked"));
+ f.setLayout(new FlowLayout());
+ f.add(b); f.add(l);
+ f.setSize(250, 120); f.setVisible(true);
+ }
+}
+
+
+
+javac Btn.java
+java Btn
