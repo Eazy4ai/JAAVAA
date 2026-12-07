@@ -1,0 +1,8 @@
+class Student {
+ String name; int roll, marks;
+ Student(String n, int r, int m) { name = n; roll = r; marks = m; }
+ public static void main(String[] args) {
+ Student s = new Student("vaishnavi", 501, 85);
+ System.out.println(s.name + " " + s.roll + " " + s.marks);
+ }
+}
