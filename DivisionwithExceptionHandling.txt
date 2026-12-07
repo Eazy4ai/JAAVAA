@@ -1,0 +1,16 @@
+class Div {
+ public static void main(String[] args) {
+ try {
+ System.out.println(10 / 0);
+ } catch (ArithmeticException e) {
+ System.out.println("Cannot divide by zero");
+ }
+ }
+}
+
+
+
+
+javac Div.java
+java Div
+Cannot divide by zero
