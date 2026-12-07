@@ -1,0 +1,8 @@
+class Area {
+ static int area(int s) { return s * s; }
+ static int area(int l, int b) { return l * b; }
+ public static void main(String[] args) {
+ System.out.println("Square: " + area(4));
+ System.out.println("Rectangle: " + area(4, 5));
+ }
+}
